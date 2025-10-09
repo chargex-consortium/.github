@@ -6,7 +6,7 @@ This GitHub organization collects open-source projects, models, and tools develo
 
 The consortium’s mission is clear: **work together as EV industry stakeholders to measure and significantly improve public charging reliability and usability**.  
 
-Funded by the **Joint Office of Energy & Transportation (JOET)**, ChargeX addresses critical EV-charging challenges—payment processing and user interfaces, vehicle-charger communication, and diagnostic data sharing ([driveelectric.gov](https://driveelectric.gov)), so that public chargers **work the first time, every time**.
+ChargeX addresses critical EV-charging challenges—payment processing and user interfaces, vehicle-charger communication, and diagnostic data sharing ([driveelectric.gov](https://driveelectric.gov)), so that public chargers **work the first time, every time**.
 
 Whether you’re an EV researcher, charging-station developer, automaker, test-lab engineer or consumer advocate, these repositories provide **reference implementations, sequence diagrams, test plans and analytical tools** to help improve EV charging standards, interoperability, OCPP, ISO 15118, SAE J1772, EVSE reliability, smart charging and related technologies.
 
